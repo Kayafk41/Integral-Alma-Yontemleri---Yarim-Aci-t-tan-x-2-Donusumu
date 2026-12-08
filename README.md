@@ -17,7 +17,6 @@ Bu depo, **MAT111 Matematik I** dersi dönem projesi (**Konu No: 54**) kapsamın
 | **Ders** | MAT111 — Matematik I |
 | **Proje Konusu** | Konu No: 54 — Rasyonel Trigonometrik İntegraller |
 | **Hazırlayan** | Ömer Faruk Kaya |
-| **Öğrenci No** | `260501034` |
 | **Bölüm** | Bilgisayar Mühendisliği |
 
 ---
