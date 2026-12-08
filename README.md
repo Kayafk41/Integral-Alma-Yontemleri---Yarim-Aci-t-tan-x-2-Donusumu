@@ -1,0 +1,1 @@
+# Integral-Alma-Yontemleri---Yarim-Aci-t-tan-x-2-Donusumu
